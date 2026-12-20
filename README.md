@@ -6,7 +6,7 @@ This project uses SNCF Open Data to compare punctuality, cancellations and repor
 
 Arrival punctuality fell from **88.36% to 82.94% (−5.42 percentage points)** between January–September 2025 and the same period in 2026. Excluding February from both periods, the gap remained at 3.10 points.
 
-[View results and recommendations](https://denoskume.github.io/tgv-punctuality-analysis/results.html) · [Open the KPI table](outputs/tables/kpi_summary.csv)
+<a href="https://denoskume.github.io/portfolio/#/tgv/results" target="_blank" rel="noopener noreferrer">View results</a> · [Open the KPI table](outputs/tables/kpi_summary.csv)
 
 ## Quick start
 
@@ -19,16 +19,14 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Open the [five notebooks](notebooks/) in numerical order. See the [getting started guide](https://denoskume.github.io/tgv-punctuality-analysis/getting-started.html) for setup and expected outputs.
+Open the [five notebooks](notebooks/) in numerical order.
 
-## Links
+<a href="https://denoskume.github.io/portfolio/#/tgv/methodology/implementation" target="_blank" rel="noopener noreferrer">Reproduction steps</a>
 
-- [Study overview](https://denoskume.github.io/tgv-punctuality-analysis/)
-- [Business problem](https://denoskume.github.io/tgv-punctuality-analysis/business-problem.html)
-- [Dataset](https://denoskume.github.io/tgv-punctuality-analysis/dataset.html)
-- [Methodology](https://denoskume.github.io/tgv-punctuality-analysis/approach.html)
-- [Analysis notebooks](https://denoskume.github.io/tgv-punctuality-analysis/notebooks.html)
-- [Results and limitations](https://denoskume.github.io/tgv-punctuality-analysis/results.html)
-- [Sources and licence](https://denoskume.github.io/tgv-punctuality-analysis/references.html)
+## Project documentation
+
+<a href="https://denoskume.github.io/portfolio/#/tgv/overview" target="_blank" rel="noopener noreferrer">Overview</a> · <a href="https://denoskume.github.io/portfolio/#/tgv/data" target="_blank" rel="noopener noreferrer">Data</a> · <a href="https://denoskume.github.io/portfolio/#/tgv/methodology" target="_blank" rel="noopener noreferrer">Methodology</a> · <a href="https://denoskume.github.io/portfolio/#/tgv/results" target="_blank" rel="noopener noreferrer">Results</a> · <a href="https://denoskume.github.io/portfolio/#/tgv/discussion" target="_blank" rel="noopener noreferrer">Discussion</a>
+
+[Analysis notebooks](notebooks/) · <a href="https://denoskume.github.io/portfolio/#/tgv/discussion/references" target="_blank" rel="noopener noreferrer">Sources and licence</a>
 
 Data © SNCF Voyageurs · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
