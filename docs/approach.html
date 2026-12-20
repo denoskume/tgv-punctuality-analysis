@@ -1,18 +1,11 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methodology | TGV Punctuality Analysis</title>
-<link rel="stylesheet" href="assets/site.css">
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
-<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
-<nav class="navigation" aria-label="Primary navigation"><a href="index.html">Documentation</a><a href="getting-started.html">Getting Started</a><a href="business-problem.html">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html" aria-current="page">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html">Results</a><a href="references.html">References</a></nav></header>
-<main id="main" class="article-grid">
-<article><h1>Methodology</h1>
-<p>Compare the same nine months in each year. Add monthly train counts before calculating rates so that each train carries the same weight.</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method | TGV Punctuality Analysis</title><link rel="stylesheet" href="assets/site.css?v=2"></head>
+<body><header><div class="bar"><a class="brand" href="index.html"><svg width="44" height="32" viewBox="0 0 44 32" fill="none" aria-hidden="true"><path fill="#6be1d2" d="M1 4h19q9 0 16 8l6 7H12l3-5h16q-5-5-12-5H1z"/><path fill="white" d="M7 23h35l-3 5H4zM1 14h10l-3 5H1z"/></svg>TGV Punctuality Analysis</a>
+<nav><a href="index.html">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html" aria-current="page">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav><details class="mobile"><summary>Menu</summary><nav><a href="index.html">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html" aria-current="page">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav></details></div></header>
+<main id="main"><div class="intro"><div class="label">Method</div><h1>How the indicators are calculated</h1><p>Compare the same nine months in each year. Add monthly train counts before calculating rates so that each train carries the same weight.</p></div>
+
+
 <h2 id="metrics">Seven operational indicators</h2>
 <p>Let S denote scheduled trains, C cancellations, O operated trains, D late departures and A late arrivals. The source classifies arrival delays using a threshold that depends on planned journey duration.</p>
 <div class="wrap"><table class=""><thead><tr><th>Indicator</th><th>Calculation</th><th>Unit</th></tr></thead><tbody>
@@ -30,7 +23,5 @@
 <p>Remove February from both periods and recompute punctuality using the remaining train counts. This tests how much the headline result depends on the most unusual month. The nine-month result remains the primary estimate.</p>
 <h2 id="shares">Reported causes</h2>
 <p>For each category, average the nine monthly percentages with equal weight. The metadata do not establish the exact attribution counts. The resulting shares describe a typical monthly distribution and cannot be converted into numbers of affected trains.</p>
-<p><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/03_performance_analysis.ipynb">Inspect the KPI calculations</a> · <a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/05_delay_diagnosis.ipynb">Inspect the cause comparison</a></p><nav class="adjacent" aria-label="Related pages"><a href="dataset.html">← Dataset</a><a href="notebooks.html">Analysis Notebooks →</a></nav></article><aside class="outline" aria-label="On this page"><div>On this page</div><ul><li><a href="#metrics">Seven operational indicators</a></li><li><a href="#change">Compare periods</a></li><li><a href="#sensitivity">February sensitivity check</a></li><li><a href="#shares">Reported causes</a></li></ul></aside></main>
-<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
-<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
-</body></html>
+<p><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/03_performance_analysis.ipynb">Inspect the KPI calculations</a> · <a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/05_delay_diagnosis.ipynb">Inspect the cause comparison</a></p></main>
+<footer><span>Data © SNCF Voyageurs</span><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository</a></footer></body></html>

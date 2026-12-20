@@ -1,4 +1,4 @@
-# TGV Punctuality Analysis (TPA)
+# TGV Punctuality Analysis
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![pandas](https://img.shields.io/badge/pandas-Data_Analysis-150458?logo=pandas)](https://pandas.pydata.org/) [![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)](notebooks/) [![SNCF](https://img.shields.io/badge/Data-SNCF_Open_Data-00876C)](https://ressources.data.sncf.com/explore/dataset/regularite-mensuelle-tgv-aqst/)
 
@@ -23,12 +23,12 @@ Open the [five notebooks](notebooks/) in numerical order. See the [getting start
 
 ## Links
 
-- [Documentation](https://denoskume.github.io/tgv-punctuality-analysis/)
+- [Study overview](https://denoskume.github.io/tgv-punctuality-analysis/)
 - [Business problem](https://denoskume.github.io/tgv-punctuality-analysis/business-problem.html)
 - [Dataset](https://denoskume.github.io/tgv-punctuality-analysis/dataset.html)
 - [Methodology](https://denoskume.github.io/tgv-punctuality-analysis/approach.html)
 - [Analysis notebooks](https://denoskume.github.io/tgv-punctuality-analysis/notebooks.html)
 - [Results and limitations](https://denoskume.github.io/tgv-punctuality-analysis/results.html)
-- [References and credits](https://denoskume.github.io/tgv-punctuality-analysis/references.html)
+- [Sources and licence](https://denoskume.github.io/tgv-punctuality-analysis/references.html)
 
-Data © SNCF Voyageurs · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) · Independent analysis by Denos Kume.
+Data © SNCF Voyageurs · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)

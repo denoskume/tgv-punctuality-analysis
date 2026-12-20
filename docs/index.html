@@ -1,40 +1,8 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Documentation | TGV Punctuality Analysis</title>
-<link rel="stylesheet" href="assets/site.css">
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
-<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
-<nav class="navigation" aria-label="Primary navigation"><a href="index.html" aria-current="page">Documentation</a><a href="getting-started.html">Getting Started</a><a href="business-problem.html">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html">Results</a><a href="references.html">References</a></nav></header>
-<main id="main" class="article-single">
-<article><p class="eyebrow">Statistical Analysis · Operational Diagnosis · Decision Support</p>
-<h1>TGV Punctuality Analysis (TPA)</h1>
-<p class="lead">On the Nantes → Paris-Montparnasse route, arrival punctuality fell from <strong>88.36% to 82.94%</strong> between January–September 2025 and the same months in 2026.</p>
-<div class="metrics">
-<div class="metric">Arrival punctuality<strong>−5.42 pp</strong><small>Change in percentage points</small></div>
-<div class="metric">Operated trains<strong>−3.87%</strong><small>5,584 in 2025 → 5,368 in 2026</small></div>
-<div class="metric">Cancellation rate<strong>1.92%</strong><small>Up from 0.80% in 2025</small></div></div>
-<h2 id="overview">Overview</h2>
-<p>This independent analysis uses SNCF Voyageurs monthly data to compare service reliability on one directional route. Punctuality fell in eight of nine months. February had the largest gap, but the decline persisted even when both February records were excluded.</p>
-<h2 id="objective">Objective</h2>
-<p>Identify when the service deteriorated and which incidents the operations team should investigate first.</p>
-<h2 id="results">Key Results</h2>
-<figure><a href="assets/monthly_arrival_punctuality.png"><img src="assets/monthly_arrival_punctuality.png" alt="Monthly arrival punctuality in 2025 and 2026. February fell from 92.20% to 64.89%."></a><figcaption>September was the only month that improved. <a href="results.html">Explore results and recommendations →</a></figcaption></figure>
-<h2 id="highlights">Project Highlights</h2>
-<div class="wrap"><table class=""><thead><tr><th>Original rows</th><th>Selected fields</th><th>Study months</th><th>KPIs</th><th>Notebooks</th><th>Charts</th></tr></thead><tbody>
-<tr><td>12,907</td><td>17 of 26</td><td>18</td><td>7</td><td>5</td><td>7</td></tr></tbody></table></div>
-<section class="start"><h2 id="explore">Explore the Documentation</h2><div class="cards"><section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4z M7 9l3 3-3 3 M12 15h5"/></svg><h3>Getting Started</h3><p>Set up Python and reproduce the five notebooks.</p><a class="doc-card-link" href="getting-started.html">View getting started →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5H5v16h14V5h-3 M8 3h8v4H8z M9 12h6 M9 16h4"/></svg><h3>Business Problem</h3><p>Read the simulated request from the operations team.</p><a class="doc-card-link" href="business-problem.html">View business problem →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0-16 0 M4 6v12a8 3 0 0 0 16 0V6 M4 12a8 3 0 0 0 16 0"/></svg><h3>Dataset</h3><p>Check the source, monthly coverage and field selection.</p><a class="doc-card-link" href="dataset.html">View dataset →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z M8 8h8 M8 12h3 M8 16h2 M15 12v5 M13 15h4"/></svg><h3>Methodology</h3><p>Review KPI formulas and the February comparison.</p><a class="doc-card-link" href="approach.html">View methodology →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h14v18H6z M3 7h5 M3 12h5 M3 17h5 M12 8h4 M12 12h4"/></svg><h3>Analysis Notebooks</h3><p>Open the five executed notebooks on GitHub.</p><a class="doc-card-link" href="notebooks.html">View analysis notebooks →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v17h17 M8 16v-5 M13 16V6 M18 16V9"/></svg><h3>Results</h3><p>Explore seven charts and the recommended checks.</p><a class="doc-card-link" href="results.html">View results →</a></section>
-<section class="doc-card"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q8 3 3 5v14q5-2 9 1q4-3 9-1V5q-5-2-9 1v14"/></svg><h3>References</h3><p>Find the source metadata, attribution and licence.</p><a class="doc-card-link" href="references.html">View references →</a></section>
-</div></section><nav class="adjacent" aria-label="Related pages"><a href="getting-started.html">Getting Started →</a></nav></article></main>
-<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
-<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview | TGV Punctuality Analysis</title><link rel="stylesheet" href="assets/site.css?v=2"></head>
+<body><header><div class="bar"><a class="brand" href="index.html"><svg width="44" height="32" viewBox="0 0 44 32" fill="none" aria-hidden="true"><path fill="#6be1d2" d="M1 4h19q9 0 16 8l6 7H12l3-5h16q-5-5-12-5H1z"/><path fill="white" d="M7 23h35l-3 5H4zM1 14h10l-3 5H1z"/></svg>TGV Punctuality Analysis</a>
+<nav><a href="index.html" aria-current="page">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav><details class="mobile"><summary>Menu</summary><nav><a href="index.html" aria-current="page">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav></details></div></header>
+<main id="main"><div class="intro"><div class="label">TGV punctuality  /  January – September</div><h1>Nantes to Paris-Montparnasse</h1><p>Arrival punctuality fell by <strong>5.42 percentage points</strong> in 2026. Trains arrived late more often in eight of the nine months compared with 2025.</p></div>
+<div class="metrics"><div>2025 punctuality<b>88.36%</b></div><div>2026 punctuality<b>82.94%</b></div><div>Additional late arrivals<b>266</b></div></div><figure><a href="assets/monthly_arrival_punctuality.png"><img alt="Arrival punctuality by month in 2025 and 2026." src="assets/monthly_arrival_punctuality.png"/></a><figcaption>February fell from 92.20% to 64.89%. September was the only month that improved.</figcaption></figure><h2>How much did February matter?</h2><p>February saw the sharpest decline. Even after removing it from both years, punctuality fell from 87.92% to 84.82%, a gap of 3.10 points.</p><a class="button" href="results.html">Explore the results</a></main>
+<footer><span>Data © SNCF Voyageurs</span><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository</a></footer></body></html>

@@ -1,73 +1,14 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Business Problem | TGV Punctuality Analysis</title>
-<link rel="stylesheet" href="assets/site.css">
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
-<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
-<nav class="navigation" aria-label="Primary navigation"><a href="index.html">Documentation</a><a href="getting-started.html">Getting Started</a><a href="business-problem.html" aria-current="page">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html">Results</a><a href="references.html">References</a></nav></header>
-<main id="main" class="article-grid">
-<article>
-<h1>Business Problem</h1>
-<h2 id="context">1. Business Context</h2>
-<p>Railway punctuality is a key performance indicator for assessing service reliability and operational efficiency.</p>
-<p>The Nantes–Paris-Montparnasse TGV route is the focus of this study. The objective is to evaluate how service performance evolved between January–September 2025 and January–September 2026 using publicly available SNCF operational data.</p>
-
-<h2 id="request">2. Business Request</h2>
-<div class="brief"><small>Simulated operational management request</small>
-<p><strong>Subject — TGV punctuality assessment | Nantes–Paris-Montparnasse</strong></p>
-<p>Hi Denos,</p>
-<p>We would like to assess the evolution of TGV punctuality on the Nantes–Paris-Montparnasse route.</p>
-<p>Could you compare the first nine months of 2026 with the corresponding period in 2025?</p>
-<p>We are particularly interested in understanding whether service reliability has improved or deteriorated, identifying the periods most affected by disruptions and determining which operational issues deserve further investigation.</p>
-<p>Please provide a concise analysis supported by measurable indicators, visualizations and actionable recommendations.</p>
-<p>Best regards,<br>Operations Manager</p></div>
-
-<h2 id="question">3. Business Question</h2>
-<p class="brief"><strong>How has TGV arrival punctuality evolved on the Nantes–Paris-Montparnasse route between January–September 2025 and January–September 2026, and which operational issues should be investigated first?</strong></p>
-
-<h2 id="objectives">4. Analytical Objectives</h2>
-<div class="wrap"><table><thead><tr><th scope="col">ID</th><th scope="col">Objective</th></tr></thead>
-<tbody>
-<tr><td>O1</td><td>Assess the quality and reliability of the available data.</td></tr>
-<tr><td>O2</td><td>Measure and compare operational performance indicators.</td></tr>
-<tr><td>O3</td><td>Identify months associated with significant performance deterioration.</td></tr>
-<tr><td>O4</td><td>Investigate reported causes of delays.</td></tr>
-<tr><td>O5</td><td>Provide evidence-based operational recommendations.</td></tr>
-</tbody></table></div>
-
-<h2 id="scope">5. Scope of Analysis</h2>
-<div class="wrap"><table><thead><tr><th scope="col">Dimension</th><th scope="col">Scope</th></tr></thead>
-<tbody>
-<tr><td>Industry</td><td>Railway transportation</td></tr>
-<tr><td>Service</td><td>TGV</td></tr>
-<tr><td>Departure station</td><td>Nantes</td></tr>
-<tr><td>Arrival station</td><td>Paris-Montparnasse</td></tr>
-<tr><td>Reference period</td><td>January–September 2025</td></tr>
-<tr><td>Comparison period</td><td>January–September 2026</td></tr>
-<tr><td>Temporal granularity</td><td>Monthly</td></tr>
-<tr><td>Data source</td><td>SNCF Open Data</td></tr>
-</tbody></table></div>
-<h3>Out of Scope</h3>
-<ul><li>Reverse route analysis.</li><li>Individual train tracking.</li><li>Weather-specific analysis.</li><li>Predictive modelling.</li><li>Causal inference.</li></ul>
-
-<h2 id="approach">6. Analytical Approach</h2>
-<div class="wrap"><table><thead><tr><th scope="col">Notebook</th><th scope="col">Purpose</th><th scope="col">Expected deliverable</th></tr></thead>
-<tbody>
-<tr><td><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/01_data_understanding.ipynb">01 — Data Understanding</a></td><td>Understand the dataset and identify relevant variables.</td><td>Dataset overview</td></tr>
-<tr><td><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/02_data_preparation.ipynb">02 — Data Preparation</a></td><td>Assess data quality and prepare the analytical dataset.</td><td>Validated dataset</td></tr>
-<tr><td><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/03_performance_analysis.ipynb">03 — Performance Analysis</a></td><td>Calculate and compare operational KPIs.</td><td>Performance summary</td></tr>
-<tr><td><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/04_monthly_performance_analysis.ipynb">04 — Monthly Performance Analysis</a></td><td>Identify critical periods and monthly variations.</td><td>Trend analysis</td></tr>
-<tr><td><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/05_delay_diagnosis.ipynb">05 — Delay Diagnosis &amp; Recommendations</a></td><td>Investigate reported causes and formulate recommendations.</td><td>Operational diagnosis</td></tr>
-</tbody></table></div>
-
-<h2 id="outcome">7. Expected Outcome</h2>
-<p>The analysis should enable the operations manager to determine whether punctuality has improved or deteriorated, quantify the magnitude of the change and prioritize operational investigations.</p>
-<nav class="adjacent" aria-label="Related pages"><a href="getting-started.html">← Getting Started</a><a href="dataset.html">Dataset →</a></nav></article><aside class="outline" aria-label="On this page"><div>On this page</div><ul><li><a href="#context">1. Business Context</a></li><li><a href="#request">2. Business Request</a></li><li><a href="#question">3. Business Question</a></li><li><a href="#objectives">4. Analytical Objectives</a></li><li><a href="#scope">5. Scope of Analysis</a></li><li><a href="#approach">6. Analytical Approach</a></li><li><a href="#outcome">7. Expected Outcome</a></li></ul></aside></main>
-<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
-<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
-</body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question | TGV Punctuality Analysis</title><link rel="stylesheet" href="assets/site.css?v=2"></head>
+<body><header><div class="bar"><a class="brand" href="index.html"><svg width="44" height="32" viewBox="0 0 44 32" fill="none" aria-hidden="true"><path fill="#6be1d2" d="M1 4h19q9 0 16 8l6 7H12l3-5h16q-5-5-12-5H1z"/><path fill="white" d="M7 23h35l-3 5H4zM1 14h10l-3 5H1z"/></svg>TGV Punctuality Analysis</a>
+<nav><a href="index.html">Overview</a><a href="business-problem.html" aria-current="page">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav><details class="mobile"><summary>Menu</summary><nav><a href="index.html">Overview</a><a href="business-problem.html" aria-current="page">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html">Setup</a><a href="references.html">Sources</a></nav></details></div></header>
+<main id="main"><div class="intro"><div class="label">Business question</div><h1>Did punctuality decline in 2026?</h1><p>Compare TGV services from Nantes to Paris-Montparnasse from January to September in both years. The return journey and services to Paris-Vaugirard are outside the study.</p></div>
+<h2 id="question">How to assess the change</h2>
+<p>Measure the share of operated trains that arrived on time. Track cancellations separately because a cancelled train never enters the arrival count.</p>
+<h2 id="objectives">What needs investigation?</h2><ol>
+<li>Did delays become more frequent, longer, or both?</li>
+<li>Does the decline persist when February is excluded from both years?</li>
+<li>Which reported delay categories warrant a closer review in February and June?</li></ol>
+<p><a href="results.html">Read the findings and recommendations</a></p></main>
+<footer><span>Data © SNCF Voyageurs</span><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository</a></footer></body></html>

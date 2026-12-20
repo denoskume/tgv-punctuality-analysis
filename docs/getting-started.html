@@ -1,25 +1,18 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Getting Started | TGV Punctuality Analysis</title>
-<link rel="stylesheet" href="assets/site.css">
-</head><body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
-<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
-<nav class="navigation" aria-label="Primary navigation"><a href="index.html">Documentation</a><a href="getting-started.html" aria-current="page">Getting Started</a><a href="business-problem.html">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html">Results</a><a href="references.html">References</a></nav></header>
-<main id="main" class="article-grid">
-<article><h1>Getting Started</h1>
-<p>To read the analysis without installing Python, open the <a href="notebooks.html">executed notebooks</a> or <a href="results.html">results</a>.</p>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup | TGV Punctuality Analysis</title><link rel="stylesheet" href="assets/site.css?v=2"></head>
+<body><header><div class="bar"><a class="brand" href="index.html"><svg width="44" height="32" viewBox="0 0 44 32" fill="none" aria-hidden="true"><path fill="#6be1d2" d="M1 4h19q9 0 16 8l6 7H12l3-5h16q-5-5-12-5H1z"/><path fill="white" d="M7 23h35l-3 5H4zM1 14h10l-3 5H1z"/></svg>TGV Punctuality Analysis</a>
+<nav><a href="index.html">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html" aria-current="page">Setup</a><a href="references.html">Sources</a></nav><details class="mobile"><summary>Menu</summary><nav><a href="index.html">Overview</a><a href="business-problem.html">Question</a><a href="results.html">Results</a><a href="dataset.html">Data</a><a href="approach.html">Method</a><a href="notebooks.html">Notebooks</a><a href="getting-started.html" aria-current="page">Setup</a><a href="references.html">Sources</a></nav></details></div></header>
+<main id="main"><div class="intro"><div class="label">Setup</div><h1>Run the analysis</h1><p>To read the analysis without installing Python, open the <a href="notebooks.html">executed notebooks</a> or <a href="results.html">results</a>.</p></div>
+
+
 <h2 id="install">Set up Python</h2>
 <p>From PowerShell on Windows, use Git and Python 3.12 to create an isolated environment.</p>
 <pre><code>git clone https://github.com/denoskume/tgv-punctuality-analysis.git
 cd tgv-punctuality-analysis
 py -3.12 -m venv .venv
-.&#92;.venv&#92;Scripts&#92;python.exe -m pip install -r requirements.txt
-.&#92;.venv&#92;Scripts&#92;python.exe -m jupyterlab</code></pre>
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m jupyterlab</code></pre>
 <p>On macOS or Linux, use <code>python3.12 -m venv .venv</code> and <code>.venv/bin/python</code> for the last two commands. In VS Code, select the same environment as the notebook kernel.</p>
 <h2 id="run">Run the notebooks</h2>
 <p>Open files 01 through 05 from <code>notebooks/</code> in order. Restart the kernel and run all cells for each file. Relative paths assume the notebook directory is the working directory.</p>
@@ -27,7 +20,5 @@ py -3.12 -m venv .venv
 <h2 id="check">Check the outputs</h2>
 <ul><li>02 exports 18 rows and 17 columns to <code>data/processed/tgv_cleaned.csv</code>.</li><li>03 exports seven KPIs to <code>outputs/tables/kpi_summary.csv</code>.</li><li>04 and 05 produce five and two PNG files respectively in <code>outputs/figures/</code>.</li></ul>
 <p>Check for a punctuality change of −5.42 points over nine months and −3.10 points without February.</p>
-<h2 id="site">Maintain this site</h2><p>Open <code>docs/index.html</code> locally or publish the <code>docs</code> directory from the main branch. The pages are static. When updating the analysis, refresh the reported values and copy the seven updated figures into <code>docs/assets/</code>.</p><nav class="adjacent" aria-label="Related pages"><a href="index.html">← Documentation</a><a href="business-problem.html">Business Problem →</a></nav></article><aside class="outline" aria-label="On this page"><div>On this page</div><ul><li><a href="#install">Set up Python</a></li><li><a href="#run">Run the notebooks</a></li><li><a href="#check">Check the outputs</a></li><li><a href="#site">Maintain this site</a></li></ul></aside></main>
-<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
-<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
-</body></html>
+</main>
+<footer><span>Data © SNCF Voyageurs</span><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository</a></footer></body></html>
