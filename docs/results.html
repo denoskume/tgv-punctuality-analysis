@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results | TGV Punctuality Analysis</title>
+<link rel="stylesheet" href="assets/site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
+<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
+<nav class="navigation" aria-label="Primary navigation"><a href="index.html">Documentation</a><a href="getting-started.html">Getting Started</a><a href="business-problem.html">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html" aria-current="page">Results</a><a href="references.html">References</a></nav></header>
+<main id="main" class="article-grid">
+<article><h1>Results and Recommendations</h1>
+<p class="lead">Late arrivals increased from 650 to 916 even as 216 fewer trains ran. Arrival punctuality fell by <strong>5.42 percentage points</strong>.</p>
+<h2 id="summary">January–September comparison</h2>
+<div class="wrap"><table class="num"><thead><tr><th>Indicator</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody>
+<tr><td>Operated trains</td><td>5,584</td><td>5,368</td><td>−216</td></tr>
+<tr><td>Arrival punctuality</td><td>88.36%</td><td>82.94%</td><td>−5.42 pp</td></tr>
+<tr><td>Departure delay rate</td><td>26.58%</td><td>28.52%</td><td>+1.94 pp</td></tr>
+<tr><td>Arrival delay rate</td><td>11.64%</td><td>17.06%</td><td>+5.42 pp</td></tr>
+<tr><td>Mean departure delay</td><td>12.61 min</td><td>15.08 min</td><td>+2.47 min</td></tr>
+<tr><td>Mean arrival delay</td><td>44.81 min</td><td>43.59 min</td><td>−1.23 min</td></tr>
+<tr><td>Cancellation rate</td><td>0.80%</td><td>1.92%</td><td>+1.12 pp</td></tr></tbody></table></div>
+<p class="muted">Changes use unrounded values. Means refer to delayed trains. <a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">Open KPI table ↗</a></p>
+<h2 id="monthly">When did punctuality fall?</h2>
+<figure><a href="assets/monthly_traffic_volume.png"><img src="assets/monthly_traffic_volume.png" alt="Monthly traffic volumes by year, with a low of 507 trains in February 2026."></a><figcaption>Traffic fell in eight months. February had 70 fewer trains than in 2025.</figcaption></figure>
+<figure><a href="assets/monthly_arrival_punctuality.png"><img src="assets/monthly_arrival_punctuality.png" alt="Arrival punctuality by month in 2025 and 2026."></a><figcaption>February fell from 92.20% to 64.89%. September was the only month that improved.</figcaption></figure>
+<h2 id="sensitivity">Does the decline persist without February?</h2>
+<div class="wrap"><table class="num"><thead><tr><th>Period</th><th>2025</th><th>2026</th><th>Gap</th></tr></thead><tbody>
+<tr><td>All nine months</td><td>88.36%</td><td>82.94%</td><td>−5.42 pp</td></tr>
+<tr><td>Excluding February</td><td>87.92%</td><td>84.82%</td><td>−3.10 pp</td></tr></tbody></table></div>
+<p>Yes. The gap narrowed by 2.32 points, and punctuality still fell in seven of the eight remaining months.</p>
+<h2 id="delays">Frequency and severity</h2>
+<figure><a href="assets/monthly_delay_frequency.png"><img src="assets/monthly_delay_frequency.png" alt="Departure and arrival delay rates by month."></a><figcaption>Departure delays peaked in July 2026 (36.75%). Arrival delays peaked in February 2026 (35.11%).</figcaption></figure>
+<figure><a href="assets/monthly_delay_severity.png"><img src="assets/monthly_delay_severity.png" alt="Average minutes of delay among delayed trains."></a><figcaption>September 2025 had the longest average arrival delay (64.4 minutes). In February 2026 the average was 43.8 minutes.</figcaption></figure>
+<h2 id="cancellations">Cancellations</h2>
+<figure><a href="assets/monthly_cancellation_rate.png"><img src="assets/monthly_cancellation_rate.png" alt="Cancellation rates with peaks in February and June 2026."></a><figcaption>February (40) and June (29) accounted for 69 of 105 cancellations in 2026, or 65.71% of the nine-month total.</figcaption></figure>
+<h2 id="causes">Reported delay causes</h2>
+<figure><a href="assets/delay_cause_distribution.png"><img src="assets/delay_cause_distribution.png" alt="Average monthly share of each of six delay causes."></a><figcaption>External factors gained 16.90 points and station operations gained 10.35 points. The average gives equal weight to each month.</figcaption></figure>
+<figure><a href="assets/critical_month_delay_causes.png"><img src="assets/critical_month_delay_causes.png" alt="Comparison of reported causes in February and June of each year."></a><figcaption>External factors accounted for 81.82% of reported delay causes in February 2026. Station operations and rolling stock reuse accounted for 53.56% in June.</figcaption></figure>
+<h2 id="actions">Management priorities</h2>
+<ol><li><strong>February</strong> — Match incident logs to affected services. Identify recurring external events and review contingency plans.</li>
+<li><strong>June</strong> — Compare planned and actual turnaround times at Nantes. Check whether late inbound trains were reused for delayed departures.</li>
+<li><strong>Monthly review</strong> — Track cancellations, punctuality and average delay together. Review exceptions with the operating team.</li></ol>
+<h2 id="limits">Limits of the evidence</h2>
+<p>These figures cover one direction and nine months per year. Monthly records cannot trace individual trains or establish causes. The delay categories do not explain why trains were cancelled. That requires separate cancellation records.</p><nav class="adjacent" aria-label="Related pages"><a href="notebooks.html">← Analysis Notebooks</a><a href="references.html">References →</a></nav></article><aside class="outline" aria-label="On this page"><div>On this page</div><ul><li><a href="#summary">January–September comparison</a></li><li><a href="#monthly">When did punctuality fall?</a></li><li><a href="#sensitivity">Does the decline persist without February?</a></li><li><a href="#delays">Frequency and severity</a></li><li><a href="#cancellations">Cancellations</a></li><li><a href="#causes">Reported delay causes</a></li><li><a href="#actions">Management priorities</a></li><li><a href="#limits">Limits of the evidence</a></li></ul></aside></main>
+<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
+<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
+</body></html>

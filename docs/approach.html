@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodology | TGV Punctuality Analysis</title>
+<link rel="stylesheet" href="assets/site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner"><a class="brand" href="index.html"><span class="mark">TPA</span><span>TGV Punctuality Analysis<small>Documentation</small></span></a>
+<div class="external"><a href="https://github.com/denoskume/tgv-punctuality-analysis">GitHub repository ↗</a><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/outputs/tables/kpi_summary.csv">KPI table ↗</a></div></div>
+<nav class="navigation" aria-label="Primary navigation"><a href="index.html">Documentation</a><a href="getting-started.html">Getting Started</a><a href="business-problem.html">Business Problem</a><a href="dataset.html">Dataset</a><a href="approach.html" aria-current="page">Methodology</a><a href="notebooks.html">Analysis Notebooks</a><a href="results.html">Results</a><a href="references.html">References</a></nav></header>
+<main id="main" class="article-grid">
+<article><h1>Methodology</h1>
+<p>Compare the same nine months in each year. Add monthly train counts before calculating rates so that each train carries the same weight.</p>
+<h2 id="metrics">Seven operational indicators</h2>
+<p>Let S denote scheduled trains, C cancellations, O operated trains, D late departures and A late arrivals. The source classifies arrival delays using a threshold that depends on planned journey duration.</p>
+<div class="wrap"><table class=""><thead><tr><th>Indicator</th><th>Calculation</th><th>Unit</th></tr></thead><tbody>
+<tr><td>Operated trains</td><td>O = S − C</td><td>Trains</td></tr>
+<tr><td>Arrival punctuality</td><td>100 × (O − A) / O</td><td>%</td></tr>
+<tr><td>Departure delay rate</td><td>100 × D / O</td><td>%</td></tr>
+<tr><td>Arrival delay rate</td><td>100 × A / O</td><td>%</td></tr>
+<tr><td>Mean departure delay</td><td>Σ(Dₘ × departure meanₘ) / ΣDₘ</td><td>Minutes</td></tr>
+<tr><td>Mean arrival delay</td><td>Σ(Aₘ × arrival meanₘ) / ΣAₘ</td><td>Minutes</td></tr>
+<tr><td>Cancellation rate</td><td>100 × C / S</td><td>%</td></tr></tbody></table></div>
+<p>Subscript m denotes a month. Each mean describes delayed trains at that stage. Cancelled trains are excluded from punctuality. The arrival delay rate and punctuality sum to 100%.</p>
+<h2 id="change">Compare periods</h2>
+<p>Subtract 2025 from 2026 before rounding. Rate differences are percentage points (pp). Relative traffic change is 100 × (5,368 − 5,584) / 5,584 = −3.87%.</p>
+<h2 id="sensitivity">February sensitivity check</h2>
+<p>Remove February from both periods and recompute punctuality using the remaining train counts. This tests how much the headline result depends on the most unusual month. The nine-month result remains the primary estimate.</p>
+<h2 id="shares">Reported causes</h2>
+<p>For each category, average the nine monthly percentages with equal weight. The metadata do not establish the exact attribution counts. The resulting shares describe a typical monthly distribution and cannot be converted into numbers of affected trains.</p>
+<p><a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/03_performance_analysis.ipynb">Inspect the KPI calculations</a> · <a href="https://github.com/denoskume/tgv-punctuality-analysis/blob/main/notebooks/05_delay_diagnosis.ipynb">Inspect the cause comparison</a></p><nav class="adjacent" aria-label="Related pages"><a href="dataset.html">← Dataset</a><a href="notebooks.html">Analysis Notebooks →</a></nav></article><aside class="outline" aria-label="On this page"><div>On this page</div><ul><li><a href="#metrics">Seven operational indicators</a></li><li><a href="#change">Compare periods</a></li><li><a href="#sensitivity">February sensitivity check</a></li><li><a href="#shares">Reported causes</a></li></ul></aside></main>
+<footer><span>Denos Kume · TGV Punctuality Analysis</span><a href="#main">Back to top ↑</a></footer>
+<script>const active=document.querySelector('[aria-current="page"]');active.parentNode.scrollLeft=Math.max(0,active.offsetLeft-30);</script>
+</body></html>
