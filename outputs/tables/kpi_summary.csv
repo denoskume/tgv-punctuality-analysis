@@ -1,0 +1,8 @@
+Indicator,2025,2026,Change,Unit,Change Unit
+Operated Trains,5584.0,5368.0,-216.0,trains,trains
+Arrival Punctuality,88.36,82.94,-5.42,%,pp
+Departure Delay Rate,26.58,28.52,1.94,%,pp
+Arrival Delay Rate,11.64,17.06,5.42,%,pp
+Average Departure Delay,12.61,15.08,2.47,min,min
+Average Arrival Delay,44.81,43.59,-1.23,min,min
+Cancellation Rate,0.8,1.92,1.12,%,pp
