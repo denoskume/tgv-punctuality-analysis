@@ -1,0 +1,11 @@
+# Data manipulation
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyterlab
+ipykernel
