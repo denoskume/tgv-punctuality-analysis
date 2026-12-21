@@ -147,6 +147,10 @@ Start JupyterLab from the repository root with `python -m jupyterlab`. Open each
 
 Use the included snapshot to reproduce the figures. A fresh export from SNCF may cover a different period or include revisions.
 
+### Reproduce the published tables
+
+Run `python tests/test_analysis.py` from the repository root. The test runs the Python cells of all five notebooks in order in a temporary workspace. It compares both CSV outputs with the published values and checks that all seven PNG files are generated. Your working files remain unchanged.
+
 ## 12. Challenges and Limitations
 
 - Monthly aggregates cannot link a particular late departure to its arrival or identify a specific incident.
@@ -177,3 +181,7 @@ Data Science, Signal and Image Processing
 École Centrale de Nantes, France
 
 [GitHub](https://github.com/denoskume) · [LinkedIn](https://www.linkedin.com/in/denoskume)
+
+### License
+
+The [MIT License](LICENSE) covers the original code by Denos Kume. It excludes other contributors’ work and third-party material. SNCF Voyageurs data and the derived database remain under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
