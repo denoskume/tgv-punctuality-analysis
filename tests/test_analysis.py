@@ -59,6 +59,5 @@ class AnalysisTest(unittest.TestCase):
                 figure = work / "outputs/figures" / f"{name}.png"
                 self.assertTrue(figure.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"), name)
 
-
 if __name__ == "__main__":
     unittest.main()
