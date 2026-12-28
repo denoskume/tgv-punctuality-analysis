@@ -6,7 +6,7 @@
 
 Comparison of **TGV services from Nantes to Paris-Montparnasse** across January–September 2025 and 2026 using SNCF Open Data.
 
-**[Analysis Notebooks](notebooks/)** · **[Study Data](data/processed/tgv_cleaned.csv)** · **[KPI Table](outputs/tables/kpi_summary.csv)** · **[Results](docs/results.md)** · **[Figures](docs/figures.md)**
+**[View Interactive Dashboard](https://tgv-punctuality-dashboard.onrender.com/)** · **[Analysis Notebooks](notebooks/)** · **[Study Data](data/processed/tgv_cleaned.csv)** · **[KPI Table](outputs/tables/kpi_summary.csv)** · **[Results](docs/results.md)** · **[Figures](docs/figures.md)**
 
 ---
 
